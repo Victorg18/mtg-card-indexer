@@ -1,0 +1,1 @@
+This project will be an automated magic the gathering card indexer
